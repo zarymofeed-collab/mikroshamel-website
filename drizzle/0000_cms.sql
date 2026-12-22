@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS cms_content (id INTEGER PRIMARY KEY CHECK(id = 1), body TEXT NOT NULL, revision INTEGER NOT NULL);
+--> statement-breakpoint
+CREATE TABLE IF NOT EXISTS admin_attempt (bucket TEXT PRIMARY KEY, count INTEGER NOT NULL, until INTEGER NOT NULL);
