@@ -1,0 +1,1 @@
+{"name":"mikroshamel-website","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","check":"node --check worker/core.mjs && node --check public/app.js && node --check public/admin.js"}}
