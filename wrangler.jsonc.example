@@ -1,0 +1,7 @@
+{
+  "name": "mikroshamel-website",
+  "main": "build/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [{"binding":"DB","database_name":"mikroshamel-content","database_id":"REPLACE_WITH_DATABASE_ID","migrations_dir":"drizzle"}],
+  "r2_buckets": [{"binding":"BUCKET","bucket_name":"mikroshamel-images"}]
+}
